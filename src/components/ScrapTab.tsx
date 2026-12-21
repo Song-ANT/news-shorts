@@ -197,7 +197,7 @@ export function ScrapTab({
         <button
           type="button"
           onClick={() => setShowNewFolder((v) => !v)}
-          className="inline-flex items-center gap-1 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700/80 px-3 py-2 text-xs font-semibold text-zinc-200"
+          className="shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700/80 px-3 py-2 text-xs font-semibold text-zinc-200"
         >
           <FolderPlus className="w-3.5 h-3.5 text-sky-400" />
           새 폴더

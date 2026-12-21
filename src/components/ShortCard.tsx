@@ -138,7 +138,7 @@ export function ShortCard({
         {/* Verified Source & Topic Badge */}
         <div
           className={`absolute left-4 right-4 ${
-            isDetailModal ? "top-3" : "top-14"
+            isDetailModal ? "top-3" : "top-[82px]"
           } flex items-center justify-between gap-2`}
         >
           <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/35 backdrop-blur-md px-2.5 py-1 text-[11px] font-semibold text-emerald-300">
