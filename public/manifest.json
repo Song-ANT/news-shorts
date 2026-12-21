@@ -1,0 +1,18 @@
+{
+  "name": "신문쇼츠 (News Shorts)",
+  "short_name": "신문쇼츠",
+  "description": "기업 동향과 시사 트렌드를 검증된 실제 기사로 쇼츠처럼 넘겨보는 개인화 뉴스 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
