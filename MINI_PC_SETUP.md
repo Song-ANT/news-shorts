@@ -1,5 +1,26 @@
 # 신문쇼츠 (News Shorts) — 미니PC 서버 배포 및 운영 가이드 (AGY 전달용)
 
+## 0. 미니PC AGY 확인 질문 답변 (필수/선택 설정값)
+
+미니PC AGY가 요청한 4가지 항목에 대한 확정 답변입니다. 아래 값대로 바로 진행해 주세요.
+
+1. **GitHub 리포지토리 URL (필수)**
+   * **URL**: `https://github.com/Song-ANT/news-shorts.git` (브랜치: `master`, 계정: `Song-ANT`, **Private 레포**)
+   * **인증 방식**: 미니PC에 `gh` CLI 또는 `Song-ANT` Git/SSH 인증이 이미 되어 있다면 `gh repo clone Song-ANT/news-shorts`로 바로 클론해 주세요. (미인증 상태라면 클론 전 사용자에게 PAT 또는 `gh auth login` 1회 요청)
+2. **개인 PIN 잠금 (`APP_ACCESS_PIN`)**
+   * **설정**: `미적용` *(※ 적용을 원하면 이 줄을 `적용 (PIN: 0000)` 형태로 원하는 4~6자리 숫자로 바꿔서 보내세요)*
+3. **API 키 입력 여부 (선택)**
+   * **현재 설정**: **비워두고 0토큰 무료 원문 요약 모드로 먼저 배포**
+   * `GEMINI_API_KEY=` *(추후 필요 시 `.env.local`에 직접 추가)*
+   * `NAVER_CLIENT_ID=` *(미입력 — 무료 Bing/Google News RSS로 자동 동작)*
+   * `NAVER_CLIENT_SECRET=` *(미입력)*
+4. **외부 접속 연결 방식**
+   * **제안대로 진행 승인**: `kr-gatekeeper(한국 IP 허용) + 6863 포트 + UFW/UPnP 포트포워딩`
+   * 최종 접속 주소: `http://songant.duckdns.org:6863` (안드로이드 APK 런처 기본값과 동일)
+   * 기존 `songant.duckdns.org:6862` 서비스는 절대 건드리지 말고 유지
+
+---
+
 이 문서는 **집에 있는 미니PC(`songant.duckdns.org`)**에서 `신문쇼츠(News Shorts)`를 24시간 운영하여, **밖(버스 등)에서 스마트폰으로 접속해도 집 PC와 스크랩·설정이 100% 실시간 동기화**되도록 미니PC 측 Antigravity(AGY)가 그대로 실행할 수 있게 정리한 작업 지시서입니다.
 
 ---
